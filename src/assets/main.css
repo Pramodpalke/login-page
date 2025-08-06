@@ -1,0 +1,66 @@
+@import './base.css';
+
+body {
+  background: #fff;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  height: 100%;
+}
+
+#app {
+  max-width: 1280px;
+  font-weight: normal;
+  height: 100%;
+}
+
+/* Company Logo: top left, responsive, always visible */
+.company-logo {
+  position: fixed;
+  top: 30px;
+  left: 30px;
+  max-width: 140px;
+  height: auto;
+  z-index: 100;
+}
+@media (max-width: 600px) {
+  .company-logo {
+    top: 10px;
+    left: 10px;
+    max-width: 90px;
+  }
+}
+
+@media (max-width: 600px) {
+  .login-card,
+  .login-field,
+  .signin-btn {
+    max-width: 98vw;
+    padding-left: 1vw;
+    padding-right: 1vw;
+  }
+  .keep-logged-in-checkbox .v-selection-control__input,
+  .keep-logged-in-checkbox .v-icon,
+  .keep-logged-in-checkbox .v-checkbox-btn {
+    border-radius: 0 !important;
+    min-width: 22px !important;
+    min-height: 22px !important;
+    width: 22px !important;
+    height: 22px !important;
+    border: 2px solid #1976d2 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+
+  .keep-logged-in-checkbox .v-selection-control__ripple {
+    background: transparent !important;
+  }
+
+  /* Fixes the actual check icon inside the box */
+  .keep-logged-in-checkbox .v-icon {
+    color: #1976d2 !important;
+    font-size: 18px !important;
+    border-radius: 0 !important;
+  }
+}
